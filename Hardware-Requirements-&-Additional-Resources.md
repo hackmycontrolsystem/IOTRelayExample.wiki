@@ -13,6 +13,7 @@ Wiring:
 * Connect Arduino pin A0 to third Keyes module wire (yellow).
 
 Helpful Online Resources:
+* http://static.cactus.io/downloads/code/keyes-k853518/Keyes_K853518_Sketch.txt
 * http://static.cactus.io/img/hookups/arduino/hookup-arduino-to-keyes-k85318-sensor.jpg
 * https://www.arduino.cc/en/Serial/Begin
 * https://www.arduino.cc/en/Reference/Delay
